@@ -1,8 +1,41 @@
 {
   "source": "Flux RSS publics (BCE, CoinDesk — à étendre)",
-  "fetchedAt": "2026-11-27T14:37:32.375Z",
+  "fetchedAt": "2026-11-28T13:49:54.322Z",
   "failed": [],
   "items": [
+    {
+      "country": "GLOBAL",
+      "flag": "🌍",
+      "tag": "marche",
+      "tagLabel": "Marché",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "publishedAt": "2026-11-28T13:02:18.000Z"
+    },
+    {
+      "country": "GLOBAL",
+      "flag": "🌍",
+      "tag": "marche",
+      "tagLabel": "Marché",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "publishedAt": "2026-11-28T09:32:51.000Z"
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "tag": "bank",
+      "tagLabel": "Banque centrale",
+      "title": "Boris Vujčić: Interview with Kurier",
+      "summary": "",
+      "source": "Banque centrale européenne",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "publishedAt": "2026-11-28T08:00:00.000Z"
+    },
     {
       "country": "EU",
       "flag": "🇪🇺",
@@ -48,28 +81,6 @@
       "publishedAt": "2026-11-27T11:45:47.000Z"
     },
     {
-      "country": "GLOBAL",
-      "flag": "🌍",
-      "tag": "marche",
-      "tagLabel": "Marché",
-      "title": "Live updates: Bitcoin rebounds above $61,000 as AI stocks lead gains",
-      "summary": "Nasdaq 100 futures rose 3% ahead of Friday’s shortened U.S. trading session, with some AI cloud stocks up double-digit percentages.",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "publishedAt": "2026-11-27T11:34:37.000Z"
-    },
-    {
-      "country": "GLOBAL",
-      "flag": "🌍",
-      "tag": "marche",
-      "tagLabel": "Marché",
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "summary": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "publishedAt": "2026-11-27T11:22:42.000Z"
-    },
-    {
       "country": "EU",
       "flag": "🇪🇺",
       "tag": "bank",
@@ -101,17 +112,6 @@
       "source": "Banque centrale européenne",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
       "publishedAt": "2026-11-25T17:30:00.000Z"
-    },
-    {
-      "country": "EU",
-      "flag": "🇪🇺",
-      "tag": "bank",
-      "tagLabel": "Banque centrale",
-      "title": "Card payments edge past cash in shops; euro area consumers want both",
-      "summary": "",
-      "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
-      "publishedAt": "2026-11-25T10:00:00.000Z"
     }
   ]
 }
