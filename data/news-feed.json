@@ -1,6 +1,6 @@
 {
   "source": "Flux RSS publics (BCE, CoinDesk — à étendre)",
-  "fetchedAt": "2026-11-30T16:30:02.565Z",
+  "fetchedAt": "2026-12-01T23:24:50.098Z",
   "failed": [],
   "items": [
     {
@@ -8,33 +8,66 @@
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
-      "summary": "Shareholders may increasingly expect companies to take a more proactive approach to preempting or averting direct challenges from shareholders, write lawyers Karen Ubell and Leonard Wood.",
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-      "publishedAt": "2026-11-30T15:53:47.000Z"
+      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+      "publishedAt": "2026-12-01T22:21:42.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-      "summary": "The fund is Malaysia's first Shariah-endorsed bitcoin vehicle for retail customers. Existing funds were restricted to sophisticated investors.",
+      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+      "summary": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-      "publishedAt": "2026-11-30T15:25:16.000Z"
+      "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+      "publishedAt": "2026-12-01T16:50:53.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
-      "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
+      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+      "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
-      "publishedAt": "2026-11-30T15:08:11.000Z"
+      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+      "publishedAt": "2026-12-01T16:17:59.000Z"
+    },
+    {
+      "country": "GLOBAL",
+      "flag": "🌍",
+      "tag": "marche",
+      "tagLabel": "Marché",
+      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+      "summary": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+      "publishedAt": "2026-12-01T15:38:03.000Z"
+    },
+    {
+      "country": "GLOBAL",
+      "flag": "🌍",
+      "tag": "marche",
+      "tagLabel": "Marché",
+      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
+      "source": "CoinDesk",
+      "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+      "publishedAt": "2026-12-01T15:06:18.000Z"
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "tag": "bank",
+      "tagLabel": "Banque centrale",
+      "title": "Piero Cipollone: Interview with The Banker",
+      "summary": "",
+      "source": "Banque centrale européenne",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "publishedAt": "2026-12-01T08:00:00.000Z"
     },
     {
       "country": "EU",
@@ -46,28 +79,6 @@
       "source": "Banque centrale européenne",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
       "publishedAt": "2026-11-30T14:30:00.000Z"
-    },
-    {
-      "country": "GLOBAL",
-      "flag": "🌍",
-      "tag": "marche",
-      "tagLabel": "Marché",
-      "title": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
-      "summary": "The exchange moved the last 7,500 BTC out of its user protection fund over the weekend, citing an unnamed regulatory requirement, and put back $500 million in USDC, well under the $800 million floor its own rules set.",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
-      "publishedAt": "2026-11-30T13:11:34.000Z"
-    },
-    {
-      "country": "GLOBAL",
-      "flag": "🌍",
-      "tag": "marche",
-      "tagLabel": "Marché",
-      "title": "Strategy’s MSCI index exit may weigh on bitcoin’s price",
-      "summary": "Your day-ahead look for Nov. 30, 2026",
-      "source": "CoinDesk",
-      "link": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-      "publishedAt": "2026-11-30T12:37:47.000Z"
     },
     {
       "country": "EU",
@@ -101,17 +112,6 @@
       "source": "Banque centrale européenne",
       "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
       "publishedAt": "2026-11-27T14:00:00.000Z"
-    },
-    {
-      "country": "EU",
-      "flag": "🇪🇺",
-      "tag": "bank",
-      "tagLabel": "Banque centrale",
-      "title": "ECB Consumer Expectations Survey results – October 2026",
-      "summary": "",
-      "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "publishedAt": "2026-11-27T09:00:00.000Z"
     }
   ]
 }
