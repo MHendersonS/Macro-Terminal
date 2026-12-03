@@ -1,6 +1,6 @@
 {
   "source": "Flux RSS publics (BCE, CoinDesk — à étendre)",
-  "fetchedAt": "2026-12-01T23:24:50.098Z",
+  "fetchedAt": "2026-12-03T04:32:45.013Z",
   "failed": [],
   "items": [
     {
@@ -8,110 +8,110 @@
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+      "title": "Cash is getting tight again and the Dollar Index is rallying",
+      "summary": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-      "publishedAt": "2026-12-01T22:21:42.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+      "publishedAt": "2026-12-03T03:30:30.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "summary": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens.",
+      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "summary": "The company is discussing its options with advisers, including whether to raise fresh capital before going public, according to a source.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-      "publishedAt": "2026-12-01T16:50:53.000Z"
+      "link": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+      "publishedAt": "2026-12-02T19:48:01.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
+      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+      "summary": "The U.S. prediction markets have been bracing against a storm of state suits as the firms have been ordered to shutter in several jurisdictions.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-      "publishedAt": "2026-12-01T16:17:59.000Z"
+      "link": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+      "publishedAt": "2026-12-02T19:41:58.000Z"
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "tag": "bank",
+      "tagLabel": "Banque centrale",
+      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "summary": "",
+      "source": "Banque centrale européenne",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "publishedAt": "2026-12-02T17:30:00.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "summary": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress.",
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "summary": "While Binance says it has replaced the stolen assets and restored withdrawals, its SAFU emergency fund remains below the $1 billion target.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-      "publishedAt": "2026-12-01T15:38:03.000Z"
+      "link": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "publishedAt": "2026-12-02T16:54:36.000Z"
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "tag": "bank",
+      "tagLabel": "Banque centrale",
+      "title": "Philip R. Lane: Interview with Die Zeit",
+      "summary": "",
+      "source": "Banque centrale européenne",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "publishedAt": "2026-12-02T16:00:00.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "summary": "Ripple’s dollar token, RLUSD, has about 12% more in circulation than World Liberty Financial’s stablecoin, after USD1 lost roughly 258 million tokens in a single day.",
+      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
+      "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three…",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "publishedAt": "2026-12-01T15:06:18.000Z"
+      "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "publishedAt": "2026-12-02T16:00:00.000Z"
     },
     {
       "country": "EU",
       "flag": "🇪🇺",
       "tag": "bank",
       "tagLabel": "Banque centrale",
-      "title": "Piero Cipollone: Interview with The Banker",
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
       "summary": "",
       "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "publishedAt": "2026-12-01T08:00:00.000Z"
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "publishedAt": "2026-12-02T15:00:00.000Z"
     },
     {
       "country": "EU",
       "flag": "🇪🇺",
       "tag": "bank",
       "tagLabel": "Banque centrale",
-      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "title": "ECB publishes new digital euro progress report",
       "summary": "",
       "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "publishedAt": "2026-11-30T14:30:00.000Z"
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "publishedAt": "2026-12-02T09:00:00.000Z"
     },
     {
       "country": "EU",
       "flag": "🇪🇺",
       "tag": "bank",
       "tagLabel": "Banque centrale",
-      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
       "summary": "",
       "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "publishedAt": "2026-11-30T10:00:00.000Z"
-    },
-    {
-      "country": "EU",
-      "flag": "🇪🇺",
-      "tag": "bank",
-      "tagLabel": "Banque centrale",
-      "title": "Boris Vujčić: Interview with Kurier",
-      "summary": "",
-      "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "publishedAt": "2026-11-28T08:00:00.000Z"
-    },
-    {
-      "country": "EU",
-      "flag": "🇪🇺",
-      "tag": "bank",
-      "tagLabel": "Banque centrale",
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "summary": "",
-      "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-      "publishedAt": "2026-11-27T14:00:00.000Z"
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "publishedAt": "2026-12-02T08:40:00.000Z"
     }
   ]
 }
