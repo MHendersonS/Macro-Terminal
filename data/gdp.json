@@ -2,7 +2,7 @@
   "indicator": "gdp_growth_yoy",
   "unit": "%",
   "source": "OCDE — DF_QNA_EXPENDITURE_GROWTH_OECD (PIB, glissement annuel)",
-  "fetchedAt": "2026-12-05T13:58:33.795Z",
+  "fetchedAt": "2026-12-06T14:08:04.184Z",
   "failed": [],
   "series": {
     "FR": [
