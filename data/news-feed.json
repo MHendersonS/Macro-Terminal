@@ -1,6 +1,6 @@
 {
   "source": "Flux RSS publics (BCE, CoinDesk — à étendre)",
-  "fetchedAt": "2026-12-10T20:31:43.935Z",
+  "fetchedAt": "2026-12-11T21:39:52.227Z",
   "failed": [],
   "items": [
     {
@@ -8,55 +8,55 @@
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
-      "summary": "The crypto sector didn't get its law on the books in 2026, so the SEC, CFTC and banking agencies are going it alone.",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "summary": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
-      "publishedAt": "2026-12-10T20:05:47.000Z"
+      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+      "publishedAt": "2026-12-11T19:29:53.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
-      "summary": "Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out.",
+      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+      "summary": "Sources say the crypto prime broker balked at Payward’s offer.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
-      "publishedAt": "2026-12-10T19:55:57.000Z"
+      "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+      "publishedAt": "2026-12-11T16:03:00.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "How the Trump family's crypto venture became lender, borrower and depositor all at once",
-      "summary": "President Donald Trump's crypto ventures brought in more than $1 billion last year. Blockchain records show how World Liberty Financial used its own tokens and deposits to borrow and then shed debt.",
+      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "summary": "CoinDesk spoke to two of the world's leading computer scientists about the speed of AI's mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
-      "publishedAt": "2026-12-10T18:01:59.000Z"
+      "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "publishedAt": "2026-12-11T15:54:34.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-      "summary": "Nakamoto shares have fallen more than 99% from their peak, several companies sold all their bitcoin, and Adam Back’s BSTR scrapped its listing deal.",
+      "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
+      "summary": "Perps are changing how markets work, and their adoption is accelerating.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
-      "publishedAt": "2026-12-10T17:02:39.000Z"
+      "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+      "publishedAt": "2026-12-11T15:24:33.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-      "summary": "With the FDIC's vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve.",
+      "title": "Reports of bitcoin's death have always been greatly exaggerated",
+      "summary": "",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-      "publishedAt": "2026-12-10T16:25:10.000Z"
+      "link": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
+      "publishedAt": "2026-12-11T14:45:41.000Z"
     },
     {
       "country": "EU",
