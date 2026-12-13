@@ -1,6 +1,6 @@
 {
   "source": "Flux RSS publics (BCE, CoinDesk — à étendre)",
-  "fetchedAt": "2026-12-12T20:21:52.862Z",
+  "fetchedAt": "2026-12-13T19:41:48.175Z",
   "failed": [],
   "items": [
     {
@@ -8,55 +8,55 @@
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service.",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "publishedAt": "2026-12-12T18:55:27.000Z"
+      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "publishedAt": "2026-12-13T19:30:00.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "summary": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "publishedAt": "2026-12-12T17:43:48.000Z"
+      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "publishedAt": "2026-12-13T17:56:09.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "summary": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall.",
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have…",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "publishedAt": "2026-12-12T17:16:39.000Z"
+      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "publishedAt": "2026-12-13T17:32:11.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-      "summary": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust.",
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-      "publishedAt": "2026-12-12T16:55:48.000Z"
+      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "publishedAt": "2026-12-13T15:31:17.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "summary": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole.",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "publishedAt": "2026-12-12T15:00:00.000Z"
+      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+      "publishedAt": "2026-12-13T15:29:42.000Z"
     },
     {
       "country": "EU",
