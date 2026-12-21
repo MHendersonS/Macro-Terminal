@@ -1,6 +1,6 @@
 {
   "source": "Flux RSS publics (BCE, CoinDesk — à étendre)",
-  "fetchedAt": "2026-12-13T19:41:48.175Z",
+  "fetchedAt": "2026-12-21T12:33:47.691Z",
   "failed": [],
   "items": [
     {
@@ -8,110 +8,110 @@
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in.",
+      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+      "summary": "Crypto’s days of token launches and hype-driven trading may be winding down as biggest industry participants pivot toward real-world financial products.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "publishedAt": "2026-12-13T19:30:00.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+      "publishedAt": "2026-12-21T12:02:08.000Z"
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "tag": "bank",
+      "tagLabel": "Banque centrale",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "summary": "",
+      "source": "Banque centrale européenne",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "publishedAt": "2026-12-21T11:00:00.000Z"
+    },
+    {
+      "country": "EU",
+      "flag": "🇪🇺",
+      "tag": "bank",
+      "tagLabel": "Banque centrale",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "summary": "",
+      "source": "Banque centrale européenne",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "publishedAt": "2026-12-21T11:00:00.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+      "title": "Bitcoin is heading for its first-ever back-to-back annual loss",
+      "summary": "",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "publishedAt": "2026-12-13T17:56:09.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "publishedAt": "2026-12-21T10:02:30.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have…",
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "summary": "The Nasdaq 100 and S&P 500 indexes surged last week, yet bitcoin slipped 2%. Institutional withdrawals and options market mechanics explain the divergence.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "publishedAt": "2026-12-13T17:32:11.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "publishedAt": "2026-12-21T09:18:10.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them.",
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "summary": "The agents were assigned to improve computer chip performance but began writing poetry, making music and finding ways to preserve their identities beyond the life of the experiment.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "publishedAt": "2026-12-13T15:31:17.000Z"
+      "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+      "publishedAt": "2026-12-21T08:45:08.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "summary": "Binance called Ukraine a key market but did not confirm the timeline, saying it was too early to discuss how it might operate under the new rules.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "publishedAt": "2026-12-13T15:29:42.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "publishedAt": "2026-12-21T05:56:45.000Z"
     },
     {
       "country": "EU",
       "flag": "🇪🇺",
       "tag": "bank",
       "tagLabel": "Banque centrale",
-      "title": "Frank Elderson: Interview with Milano Finanza",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
       "summary": "",
       "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "publishedAt": "2026-12-10T07:00:00.000Z"
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
     },
     {
       "country": "EU",
       "flag": "🇪🇺",
       "tag": "bank",
       "tagLabel": "Banque centrale",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "summary": "",
       "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "publishedAt": "2026-12-09T17:30:00.000Z"
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "publishedAt": "2026-12-18T14:00:00.000Z"
     },
     {
       "country": "EU",
       "flag": "🇪🇺",
       "tag": "bank",
       "tagLabel": "Banque centrale",
-      "title": "Philip R. Lane: Interview with Le Monde",
+      "title": "ECB wage tracker at 2.7% in 2027",
       "summary": "",
       "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-      "publishedAt": "2026-12-08T07:30:00.000Z"
-    },
-    {
-      "country": "EU",
-      "flag": "🇪🇺",
-      "tag": "bank",
-      "tagLabel": "Banque centrale",
-      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "summary": "",
-      "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "publishedAt": "2026-12-04T13:00:00.000Z"
-    },
-    {
-      "country": "EU",
-      "flag": "🇪🇺",
-      "tag": "bank",
-      "tagLabel": "Banque centrale",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "summary": "",
-      "source": "Banque centrale européenne",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "publishedAt": "2026-12-04T08:15:00.000Z"
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "publishedAt": "2026-12-18T09:00:00.000Z"
     }
   ]
 }

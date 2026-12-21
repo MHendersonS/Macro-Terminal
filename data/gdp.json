@@ -2,7 +2,7 @@
   "indicator": "gdp_growth_yoy",
   "unit": "%",
   "source": "OCDE — DF_QNA_EXPENDITURE_GROWTH_OECD (PIB, glissement annuel)",
-  "fetchedAt": "2026-12-13T19:41:07.580Z",
+  "fetchedAt": "2026-12-21T12:32:21.632Z",
   "failed": [],
   "series": {
     "FR": [
@@ -318,59 +318,63 @@
     "NZ": [
       {
         "period": "2023-Q1",
-        "value": 3.150860734
+        "value": 3.449753906
       },
       {
         "period": "2023-Q2",
-        "value": 3.071238718
+        "value": 3.186872598
       },
       {
         "period": "2023-Q3",
-        "value": 1.220717816
+        "value": 1.171584073
       },
       {
         "period": "2023-Q4",
-        "value": 1.432001372
+        "value": 1.2122164
       },
       {
         "period": "2024-Q1",
-        "value": 1.478684914
+        "value": 1.345887328
       },
       {
         "period": "2024-Q2",
-        "value": 0.068010825
+        "value": 0.004248209
       },
       {
         "period": "2024-Q3",
-        "value": -1.190425637
+        "value": -1.179251961
       },
       {
         "period": "2024-Q4",
-        "value": -1.55831713
+        "value": -1.427644387
       },
       {
         "period": "2025-Q1",
-        "value": -0.715886191
+        "value": -0.628762353
       },
       {
         "period": "2025-Q2",
-        "value": -0.858053097
+        "value": -1.110151371
       },
       {
         "period": "2025-Q3",
-        "value": 1.200469874
+        "value": 1.008523745
       },
       {
         "period": "2025-Q4",
-        "value": 1.582985058
+        "value": 1.381057332
       },
       {
         "period": "2026-Q1",
-        "value": 1.667778519
+        "value": 1.316554826
       },
       {
         "period": "2026-Q2",
-        "value": 2.550736229
+        "value": 2.308232026
+      },
+      {
+        "period": "2026-Q3",
+        "value": 1.672126963
       }
     ],
     "AU": [
