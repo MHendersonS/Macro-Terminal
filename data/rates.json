@@ -2,12 +2,19 @@
   "indicator": "policy_rate",
   "unit": "%",
   "source": "FRED (Fed de Saint-Louis) — voir \"sourcesUsed\" pour le détail par pays",
-  "fetchedAt": "2026-12-21T12:33:45.270Z",
-  "failed": [
-    "US",
-    "EU"
-  ],
+  "fetchedAt": "2026-12-22T12:22:49.269Z",
+  "failed": [],
   "sourcesUsed": {
+    "US": {
+      "series": "DFEDTARU",
+      "label": "Fed — taux cible (borne haute)",
+      "isProxy": false
+    },
+    "EU": {
+      "series": "ECBDFR",
+      "label": "BCE — taux de la facilité de dépôt",
+      "isProxy": false
+    },
     "FR": {
       "series": "ECBDFR",
       "label": "BCE — taux de la facilité de dépôt (zone euro)",
@@ -45,19 +52,49 @@
     }
   },
   "series": {
-    "FR": [
+    "US": [
       {
-        "period": "2026-12-09",
-        "value": 2.5
+        "period": "2026-12-12",
+        "value": 4.25
       },
       {
-        "period": "2026-12-10",
-        "value": 2.5
+        "period": "2026-12-13",
+        "value": 4.25
       },
       {
-        "period": "2026-12-11",
-        "value": 2.5
+        "period": "2026-12-14",
+        "value": 4.25
       },
+      {
+        "period": "2026-12-15",
+        "value": 4.25
+      },
+      {
+        "period": "2026-12-16",
+        "value": 4.25
+      },
+      {
+        "period": "2026-12-17",
+        "value": 4.25
+      },
+      {
+        "period": "2026-12-18",
+        "value": 4.25
+      },
+      {
+        "period": "2026-12-19",
+        "value": 4.25
+      },
+      {
+        "period": "2026-12-20",
+        "value": 4.25
+      },
+      {
+        "period": "2026-12-21",
+        "value": 4.25
+      }
+    ],
+    "EU": [
       {
         "period": "2026-12-12",
         "value": 2.5
@@ -84,23 +121,65 @@
       },
       {
         "period": "2026-12-18",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-19",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-20",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-21",
+        "value": 2.5
+      }
+    ],
+    "FR": [
+      {
+        "period": "2026-12-12",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-13",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-14",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-15",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-16",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-17",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-18",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-19",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-20",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-21",
         "value": 2.5
       }
     ],
     "DE": [
       {
-        "period": "2026-12-09",
-        "value": 2.5
-      },
-      {
-        "period": "2026-12-10",
-        "value": 2.5
-      },
-      {
-        "period": "2026-12-11",
-        "value": 2.5
-      },
-      {
         "period": "2026-12-12",
         "value": 2.5
       },
@@ -126,6 +205,18 @@
       },
       {
         "period": "2026-12-18",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-19",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-20",
+        "value": 2.5
+      },
+      {
+        "period": "2026-12-21",
         "value": 2.5
       }
     ],
