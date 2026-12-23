@@ -2,7 +2,7 @@
   "indicator": "unemployment_rate",
   "unit": "%",
   "source": "OCDE — DF_IALFS_UNE_M (taux de chômage mensuel, 15 ans et plus)",
-  "fetchedAt": "2026-12-22T12:22:41.934Z",
+  "fetchedAt": "2026-12-23T11:58:39.962Z",
   "failed": [
     "NZ",
     "CH"
