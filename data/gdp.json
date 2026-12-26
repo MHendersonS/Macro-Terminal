@@ -2,7 +2,7 @@
   "indicator": "gdp_growth_yoy",
   "unit": "%",
   "source": "OCDE — DF_QNA_EXPENDITURE_GROWTH_OECD (PIB, glissement annuel)",
-  "fetchedAt": "2026-12-25T11:54:38.927Z",
+  "fetchedAt": "2026-12-26T11:24:46.348Z",
   "failed": [],
   "series": {
     "FR": [
@@ -126,7 +126,7 @@
       },
       {
         "period": "2026-Q3",
-        "value": 2.290199389
+        "value": 2.282564492
       }
     ],
     "DE": [
@@ -288,31 +288,31 @@
       },
       {
         "period": "2025-Q1",
-        "value": 1.762323934
+        "value": 1.733915
       },
       {
         "period": "2025-Q2",
-        "value": 1.142021345
+        "value": 1.116542094
       },
       {
         "period": "2025-Q3",
-        "value": 1.152854639
+        "value": 1.133606022
       },
       {
         "period": "2025-Q4",
-        "value": 0.801572732
+        "value": 0.853768803
       },
       {
         "period": "2026-Q1",
-        "value": 0.842683241
+        "value": 0.910210375
       },
       {
         "period": "2026-Q2",
-        "value": 1.372599483
+        "value": 1.393512288
       },
       {
         "period": "2026-Q3",
-        "value": 1.942205489
+        "value": 1.83136887
       }
     ],
     "NZ": [
