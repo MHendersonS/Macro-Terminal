@@ -1,6 +1,6 @@
 {
   "source": "Flux RSS publics (BCE, CoinDesk — à étendre)",
-  "fetchedAt": "2026-12-27T11:34:19.727Z",
+  "fetchedAt": "2026-12-28T13:52:19.341Z",
   "failed": [],
   "items": [
     {
@@ -8,55 +8,55 @@
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price.",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "summary": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "publishedAt": "2026-12-26T17:30:00.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "publishedAt": "2026-12-28T10:20:49.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model…",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "summary": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "publishedAt": "2026-12-26T12:30:00.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "publishedAt": "2026-12-28T08:35:30.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in…",
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "summary": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-      "publishedAt": "2026-12-26T02:00:00.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "publishedAt": "2026-12-28T07:54:30.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "summary": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose.",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "summary": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "publishedAt": "2026-12-25T17:00:00.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "publishedAt": "2026-12-28T07:07:51.000Z"
     },
     {
       "country": "GLOBAL",
       "flag": "🌍",
       "tag": "marche",
       "tagLabel": "Marché",
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks.",
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart.",
       "source": "CoinDesk",
-      "link": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-      "publishedAt": "2026-12-25T15:00:00.000Z"
+      "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "publishedAt": "2026-12-28T05:31:28.000Z"
     },
     {
       "country": "EU",
