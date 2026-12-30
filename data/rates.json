@@ -2,7 +2,7 @@
   "indicator": "policy_rate",
   "unit": "%",
   "source": "FRED (Fed de Saint-Louis) — voir \"sourcesUsed\" pour le détail par pays",
-  "fetchedAt": "2026-12-29T13:16:46.852Z",
+  "fetchedAt": "2026-12-30T12:30:42.390Z",
   "failed": [],
   "sourcesUsed": {
     "US": {
@@ -96,10 +96,6 @@
     ],
     "EU": [
       {
-        "period": "2026-12-19",
-        "value": 2.5
-      },
-      {
         "period": "2026-12-20",
         "value": 2.5
       },
@@ -133,15 +129,15 @@
       },
       {
         "period": "2026-12-28",
+        "value": 2.75
+      },
+      {
+        "period": "2026-12-29",
         "value": 2.75
       }
     ],
     "FR": [
       {
-        "period": "2026-12-19",
-        "value": 2.5
-      },
-      {
         "period": "2026-12-20",
         "value": 2.5
       },
@@ -175,15 +171,15 @@
       },
       {
         "period": "2026-12-28",
+        "value": 2.75
+      },
+      {
+        "period": "2026-12-29",
         "value": 2.75
       }
     ],
     "DE": [
       {
-        "period": "2026-12-19",
-        "value": 2.5
-      },
-      {
         "period": "2026-12-20",
         "value": 2.5
       },
@@ -217,6 +213,10 @@
       },
       {
         "period": "2026-12-28",
+        "value": 2.75
+      },
+      {
+        "period": "2026-12-29",
         "value": 2.75
       }
     ],
