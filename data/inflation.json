@@ -2,7 +2,7 @@
   "indicator": "inflation_cpi_yoy",
   "unit": "%",
   "source": "OCDE — DSD_PRICES@DF_PRICES_N_CP01 (CPI, glissement annuel)",
-  "fetchedAt": "2026-12-31T12:50:45.664Z",
+  "fetchedAt": "2027-01-01T13:21:46.093Z",
   "failed": [
     "JP",
     "NZ"
